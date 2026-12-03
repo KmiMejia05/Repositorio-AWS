@@ -30,7 +30,9 @@ Aquí documento mi avance en el Bootcamp de computación en la nube: entregables
 | 🌸 **Módulo 1** | Fundamentos de AWS | EC2, EBS, S3 | [MariaCamilaMejiaArango-Modulo1-Examen.pdf](./MariaCamilaMejiaArango-Modulo1-Examen.pdf) |
 | 🌸 **Módulo 2** | Bases, seguridad y analítica | RDS, MySQL (no Aurora MySQL) | [MariaCamilaMejiaArango-Modulo2-Examen1.pdf](./MariaCamilaMejiaArango-Modulo2-Examen1.pdf) |
 | 🌸 **Módulo 2** | Bases, seguridad y analítica | Lambda, lado de datos, analítica | [MariaCamilaMejiaArango-Modulo2-Examen2.pdf](./MariaCamilaMejiaArango-Modulo2-Examen2.pdf) |
-| 🌸 **Laboratorio** | Procesamiento serverless de pedidos | API Gateway, EventBridge, Step Functions, Lambda | [README del laboratorio](./README_step.md) |
+| 🌸 **Laboratorio SF** | Procesamiento serverless de pedidos | API Gateway, EventBridge, Step Functions, Lambda | [README del laboratorio](./README_step.md) |
+| 🌸 **Laboratorio SQS** | Procesamiento de mensajeria y desacoplamiento | Amazon SQS, Amazon SNS, Lambda, S# | [README del laboratorio](./MariaCamilaMejiaArango-Laboratorio-SQS.pdf) |
+
 
 ---
 
